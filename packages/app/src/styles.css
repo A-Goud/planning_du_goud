@@ -126,3 +126,7 @@ table.roster tr.gaps td { cursor: default; font-weight: 700; }
 .mark { color: var(--muted); font-size: .7rem; }
 .legend { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 0; font-size: .8rem; color: var(--muted); }
 .legend .shift { display: inline-block; }
+
+/* Signature Alix Gen IA */
+.agi-mark{display:block;width:fit-content;margin:20px auto 14px;padding:4px 8px;font:500 12px/1.2 system-ui,-apple-system,'Segoe UI',sans-serif;letter-spacing:.05em;color:inherit;opacity:.5;text-decoration:none}
+.agi-mark:hover,.agi-mark:focus-visible{opacity:.9;text-decoration:underline}
